@@ -1,0 +1,39 @@
+{
+  "@renku_data_type": "renku.domain_model.project.Project",
+  "@renku_oid": "project",
+  "agent_version": "2.9.2",
+  "annotations": [],
+  "creator": {
+    "@renku_data_type": "renku.domain_model.provenance.agent.Person",
+    "@renku_data_value": {
+      "affiliation": null,
+      "alternate_name": null,
+      "email": "lamagioviale@gmail.com",
+      "id": "mailto:lamagioviale@gmail.com",
+      "name": "Valerio Rossetti"
+    }
+  },
+  "date_created": {
+    "@renku_data_type": "datetime.datetime",
+    "@renku_data_value": "2024-11-11T15:03:53.950022+00:00"
+  },
+  "description": "",
+  "id": "/projects/lamagioviale/rag-system-handson",
+  "image": null,
+  "keywords": [],
+  "minimum_renku_version": "2.8.0",
+  "name": "RAG System - Handson",
+  "template_metadata": {
+    "@renku_data_type": "renku.domain_model.project.ProjectTemplateMetadata",
+    "@renku_data_value": {
+      "immutable_template_files": [],
+      "metadata": "{\"__template_source__\": \"https://github.com/SwissDataScienceCenter/renku-project-template\", \"__template_ref__\": \"0.7.2\", \"__template_id__\": \"python-minimal\", \"__namespace__\": \"lamagioviale\", \"__repository__\": \"https://gitlab.renkulab.io\", \"__sanitized_project_name__\": \"rag-system-handson\", \"__project_slug__\": \"lamagioviale/rag-system-handson\", \"__project_description__\": \"\", \"__renku_version__\": \"2.9.2\", \"name\": \"RAG System - Handson\", \"__name__\": \"RAG System - Handson\", \"__template_version__\": \"ee4cf00c52c6cd45363a40b55540343e9ecf70af\", \"__automated_update__\": true}",
+      "ssh_supported": true,
+      "template_id": "python-minimal",
+      "template_ref": "0.7.2",
+      "template_source": "https://github.com/SwissDataScienceCenter/renku-project-template",
+      "template_version": "ee4cf00c52c6cd45363a40b55540343e9ecf70af"
+    }
+  },
+  "version": 10
+}
